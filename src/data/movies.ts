@@ -94,7 +94,6 @@ export const castMember: CastMember[] = [
     { id: 22, movieId: 4, actorName: "우현", roleName: "김 신부" },
 ];
 
-// // 관람객 리뷰 정보
 // 관람객 리뷰 정보
 export const review: Review[] = [
     // 파묘
