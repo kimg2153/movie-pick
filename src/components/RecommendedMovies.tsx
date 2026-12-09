@@ -4,16 +4,15 @@ type Props = {
     movies: Movie[];
     onSelect: (movie: Movie) => void;
 };
+export function runtime(runtime: number): string {
+    // 시간
+    const hour = Math.floor(runtime / 60);
+    const min = Math.floor(runtime % 60);
+
+    return `${hour}시간 ${min}분`;
+}
 
 export default function RecommendedMovies({ movies, onSelect }: Props) {
-    function runtime(runtime: number): string {
-        // 시간
-        const hour = Math.floor(runtime / 60);
-        const min = Math.floor(runtime % 60);
-
-        return `${hour}시간 ${min}분`;
-    }
-
     return (
         <div>
             <p>함께 보면 좋은 영화</p>
