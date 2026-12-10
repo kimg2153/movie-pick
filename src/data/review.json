@@ -1,0 +1,61 @@
+[
+    { "idNum": 1, "id": "개돌이", "movieId": 1, "comment": "한국적인 오컬트 분위기와 배우들의 연기가 정말 좋았다.", "rating": 5 },
+    { "idNum": 2, "id": "철수", "movieId": 1, "comment": "초반의 긴장감과 몰입도가 상당히 뛰어났다.", "rating": 5 },
+    { "idNum": 3, "id": "영화광", "movieId": 1, "comment": "소재는 신선했지만 후반부 전개가 조금 아쉬웠다.", "rating": 3 },
+    { "idNum": 4, "id": "김칸트", "movieId": 1, "comment": "최민식과 김고은의 연기만으로도 볼 가치가 있다.", "rating": 4 },
+    { "idNum": 5, "id": "공포매니아", "movieId": 1, "comment": "기대했던 것보다 무섭지 않고 전개가 다소 느렸다.", "rating": 2 },
+
+    { "idNum": 6, "id": "영화사랑", "movieId": 2, "comment": "사회적 메시지와 영화적 재미를 모두 잡은 작품이다.", "rating": 5 },
+    { "idNum": 7, "id": "개돌이", "movieId": 2, "comment": "예상할 수 없는 전개와 결말이 인상적이었다.", "rating": 5 },
+    { "idNum": 8, "id": "봉봉이", "movieId": 2, "comment": "배우들의 연기와 감독의 섬세한 연출이 훌륭하다.", "rating": 5 },
+    { "idNum": 9, "id": "팝콘중독", "movieId": 2, "comment": "재미있었지만 보고 나니 마음이 너무 무거웠다.", "rating": 4 },
+    { "idNum": 10, "id": "철수", "movieId": 2, "comment": "작품성은 좋지만 개인적으로 취향에 맞지 않았다.", "rating": 3 },
+
+    { "idNum": 11, "id": "감성토끼", "movieId": 3, "comment": "영화 초반부터 눈물이 나오는 감동적인 이야기였다.", "rating": 5 },
+    { "idNum": 12, "id": "픽사팬", "movieId": 3, "comment": "어린이와 어른 모두 즐길 수 있는 따뜻한 영화다.", "rating": 5 },
+    { "idNum": 13, "id": "하늘바라기", "movieId": 3, "comment": "아름다운 영상과 음악이 오랫동안 기억에 남는다.", "rating": 5 },
+    { "idNum": 14, "id": "김칸트", "movieId": 3, "comment": "감동과 모험이 적절하게 어우러진 작품이었다.", "rating": 4 },
+    { "idNum": 15, "id": "영화광", "movieId": 3, "comment": "초반에 비해 후반부 이야기가 조금 평범했다.", "rating": 3 },
+
+    { "idNum": 16, "id": "웃음부자", "movieId": 4, "comment": "아무 생각 없이 신나게 웃을 수 있는 영화였다.", "rating": 5 },
+    { "idNum": 17, "id": "개돌이", "movieId": 4, "comment": "이성민과 이희준의 코믹한 호흡이 정말 좋았다.", "rating": 5 },
+    { "idNum": 18, "id": "팝콘중독", "movieId": 4, "comment": "공포와 코미디의 조합이 생각보다 재미있었다.", "rating": 4 },
+    { "idNum": 19, "id": "주말극장", "movieId": 4, "comment": "가볍게 즐기기 좋지만 이야기는 조금 산만했다.", "rating": 3 },
+    { "idNum": 20, "id": "철수", "movieId": 4, "comment": "과장된 개그가 많아서 개인적으로는 아쉬웠다.", "rating": 2 },
+
+    { "idNum": 21, "id": "우주여행자", "movieId": 5, "comment": "우주의 광활함과 시간에 대한 표현이 정말 인상적이었다.", "rating": 5 },
+    { "idNum": 22, "id": "김칸트", "movieId": 5, "comment": "과학적인 소재와 가족 이야기를 훌륭하게 결합한 영화다.", "rating": 5 },
+    { "idNum": 23, "id": "개돌이", "movieId": 5, "comment": "한스 짐머의 음악과 영상미가 압도적이었다.", "rating": 5 },
+    { "idNum": 24, "id": "영화광", "movieId": 5, "comment": "상대성이론을 이해하고 다시 보니 더욱 재미있었다.", "rating": 5 },
+    { "idNum": 25, "id": "철수", "movieId": 5, "comment": "내용이 조금 어렵고 상영 시간이 길게 느껴졌다.", "rating": 3 },
+
+    { "idNum": 26, "id": "액션매니아", "movieId": 6, "comment": "마동석의 시원한 액션이 정말 통쾌했다.", "rating": 5 },
+    { "idNum": 27, "id": "개돌이", "movieId": 6, "comment": "윤계상의 악역 연기가 상당히 인상적이었다.", "rating": 5 },
+    { "idNum": 28, "id": "팝콘중독", "movieId": 6, "comment": "긴장감과 유머가 적절하게 섞인 범죄 액션 영화다.", "rating": 4 },
+    { "idNum": 29, "id": "김칸트", "movieId": 6, "comment": "복잡한 생각 없이 즐길 수 있는 액션 영화였다.", "rating": 4 },
+    { "idNum": 30, "id": "감성토끼", "movieId": 6, "comment": "폭력적인 장면이 너무 많아서 보기 힘들었다.", "rating": 1 },
+
+    { "idNum": 31, "id": "감성토끼", "movieId": 7, "comment": "음악과 색감, 배우들의 연기까지 모든 것이 아름다웠다.", "rating": 5 },
+    { "idNum": 32, "id": "뮤직러버", "movieId": 7, "comment": "영화가 끝난 후에도 계속 음악을 찾아 듣게 된다.", "rating": 5 },
+    { "idNum": 33, "id": "하늘바라기", "movieId": 7, "comment": "꿈과 사랑에 대한 현실적인 이야기가 마음에 남았다.", "rating": 5 },
+    { "idNum": 34, "id": "영화사랑", "movieId": 7, "comment": "마지막 장면의 여운이 정말 길게 남는 영화였다.", "rating": 4 },
+    { "idNum": 35, "id": "철수", "movieId": 7, "comment": "뮤지컬 영화에 익숙하지 않아서 조금 지루했다.", "rating": 2 },
+
+    { "idNum": 36, "id": "공포매니아", "movieId": 8, "comment": "좁은 열차 안에서 벌어지는 긴박한 상황이 인상적이었다.", "rating": 5 },
+    { "idNum": 37, "id": "액션매니아", "movieId": 8, "comment": "좀비들의 움직임과 액션 장면이 실감 났다.", "rating": 5 },
+    { "idNum": 38, "id": "개돌이", "movieId": 8, "comment": "단순한 좀비 영화가 아니라 인간에 대한 이야기였다.", "rating": 4 },
+    { "idNum": 39, "id": "주말극장", "movieId": 8, "comment": "처음부터 끝까지 긴장감을 유지하며 재미있게 봤다.", "rating": 4 },
+    { "idNum": 40, "id": "영화광", "movieId": 8, "comment": "일부 등장인물의 행동이 지나치게 작위적으로 느껴졌다.", "rating": 3 },
+
+    { "idNum": 41, "id": "웃음부자", "movieId": 9, "comment": "처음부터 끝까지 웃음이 끊이지 않는 영화였다.", "rating": 5 },
+    { "idNum": 42, "id": "팝콘중독", "movieId": 9, "comment": "영화를 보고 나니 치킨이 먹고 싶어졌다.", "rating": 5 },
+    { "idNum": 43, "id": "김칸트", "movieId": 9, "comment": "배우들의 코믹 연기와 팀워크가 정말 훌륭했다.", "rating": 5 },
+    { "idNum": 44, "id": "주말극장", "movieId": 9, "comment": "가족이나 친구들과 함께 보기 좋은 코미디 영화다.", "rating": 4 },
+    { "idNum": 45, "id": "영화광", "movieId": 9, "comment": "재미는 있었지만 후반부 전개는 조금 예상 가능했다.", "rating": 3 },
+
+    { "idNum": 46, "id": "감성토끼", "movieId": 10, "comment": "평범한 일상의 소중함을 다시 생각하게 해주는 영화다.", "rating": 5 },
+    { "idNum": 47, "id": "하늘바라기", "movieId": 10, "comment": "사랑뿐만 아니라 가족에 대한 이야기도 감동적이었다.", "rating": 5 },
+    { "idNum": 48, "id": "개돌이", "movieId": 10, "comment": "시간 여행이라는 소재를 따뜻하게 풀어낸 작품이다.", "rating": 5 },
+    { "idNum": 49, "id": "영화사랑", "movieId": 10, "comment": "잔잔한 분위기와 배우들의 자연스러운 연기가 좋았다.", "rating": 4 },
+    { "idNum": 50, "id": "철수", "movieId": 10, "comment": "시간 여행 설정에 비해 이야기가 조금 단조로웠다.", "rating": 3 }
+]
