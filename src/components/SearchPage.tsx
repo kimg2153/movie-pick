@@ -1,16 +1,16 @@
 import { useState } from "react";
 import { GENRES } from "../types";
 import { runtime } from "./RecommendedMovies";
-import type { Movie, Review } from "../types";
+import type { Movie, Review, ViewModeUnion } from "../types";
 type Props = {
     movieData: Movie[];
     reviewData: Review[];
     setMovie: (movie: Movie) => void;
-    setSelectedId: (value: boolean) => void;
+    setViewMode: (value: ViewModeUnion) => void;
     setFavorites: (value: Record<number, boolean>) => void;
     favorites: Record<number, boolean>;
 };
-export default function SearchPage({ movieData, reviewData, setMovie, setSelectedId, setFavorites, favorites }: Props) {
+export default function SearchPage({ movieData, reviewData, setMovie, setViewMode, setFavorites, favorites }: Props) {
     const [query, setQuery] = useState("");
     const [selectedGenre, setSelectedGenre] = useState("전체");
     const [searchText, setSearchText] = useState("");
@@ -86,7 +86,7 @@ export default function SearchPage({ movieData, reviewData, setMovie, setSelecte
                                 onClick={(evt) => {
                                     evt.stopPropagation();
                                     if ((evt.target as HTMLElement).tagName !== "IMG") return;
-                                    setSelectedId(false);
+                                    setViewMode("detail");
                                     setMovie(movie);
                                 }}>
                                 <div className="relative w-40 h-60 overflow-hidden text-left">
@@ -97,7 +97,7 @@ export default function SearchPage({ movieData, reviewData, setMovie, setSelecte
                                             <p>
                                                 {movie.genre} · {runtime(movie.runtime)}
                                             </p>
-                                            <div className="flex">
+                                            <div className="flex justify-between">
                                                 <p className="text-amber-500">★ {review[`review_${movie.movieId}`].avg}</p>
                                                 <div
                                                     className="cursor-pointer ml-5"
@@ -107,7 +107,7 @@ export default function SearchPage({ movieData, reviewData, setMovie, setSelecte
                                                             [movie.movieId]: !favorites[movie.movieId],
                                                         });
                                                     }}>
-                                                    <p>{favorites[movie.movieId] ? "♥️" : "🤍"}</p>
+                                                    <p className="ml-auto w-5">{favorites[movie.movieId] ? "♥️" : "🤍"}</p>
                                                 </div>
                                             </div>
                                         </div>

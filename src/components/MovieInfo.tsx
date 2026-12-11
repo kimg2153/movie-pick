@@ -1,12 +1,16 @@
-import type { AgeRating, Movie, ShowStatus } from "../types";
+import type { AgeRating, Movie, ShowStatus, ViewModeUnion } from "../types";
 
 type Props = {
     movie: Movie;
     rating: number;
     reviewCount: number;
+    setFavorites: (value: Record<number, boolean>) => void;
+    favorites: Record<number, boolean>;
+    setViewMode: (value: ViewModeUnion) => void;
+    viewMode: ViewModeUnion;
 };
 
-export default function MovieInfo({ movie, rating, reviewCount }: Props) {
+export default function MovieInfo({ movie, rating, reviewCount, setFavorites, favorites, setViewMode, viewMode }: Props) {
     function ageRating(ageRating: AgeRating): string {
         switch (ageRating) {
             case "전체":
@@ -39,11 +43,20 @@ export default function MovieInfo({ movie, rating, reviewCount }: Props) {
     }
 
     return (
-        <div className="flex text-xl items-center">
+        <div className="flex text-xl items-end">
             <div className="w-40">
-                <img className="object-contain rounded-2xl border bg-black border-black" src={movie.imgSrc} alt={movie.movieName + " 포스터"} />
+                <button
+                    className="mb-2 border bg-slate-800/60 border-slate-700 text-xs w-20 h-8 rounded-xl cursor-pointer"
+                    onClick={(evt) => {
+                        evt.stopPropagation();
+                        evt.preventDefault();
+                        setViewMode("list");
+                    }}>
+                    ←목록으로
+                </button>
+                <img className="object-contain rounded-2xl border bg-black border-black" src={movie.imgSrc} />
             </div>
-            <div>
+            <div className="ml-5">
                 <div className="flex gap-2 text-xs font-bold">
                     <p className={`border rounded-2xl w-10 text-center ${ageRating(movie.ageRating)}`}>{movie.ageRating}</p>
                     <p className={`border rounded-2xl w-15 text-center ${showStatus(movie.showStatus)}`}>{movie.showStatus}</p>
@@ -57,6 +70,19 @@ export default function MovieInfo({ movie, rating, reviewCount }: Props) {
                     <p className="text-xl text-amber-300">★ {rating}</p>
                     <p className="text-xs translate-y-0.5">/ 5 (리뷰 {reviewCount}개)</p>
                 </div>
+
+                <button
+                    className={`border border-red-500 rounded-xl w-20 h-8 mt-2 text-xs ${favorites[movie.movieId] ? "bg-red-500 text-white" : "bg-white text-red-500 cursor-pointer"}`}
+                    onClick={(evt) => {
+                        evt.preventDefault();
+                        evt.stopPropagation();
+                        setFavorites({
+                            ...favorites,
+                            [movie.movieId]: !favorites[movie.movieId],
+                        });
+                    }}>
+                    {favorites[movie.movieId] ? "🤍찜 해제" : "♥️찜 하기"}
+                </button>
             </div>
         </div>
     );

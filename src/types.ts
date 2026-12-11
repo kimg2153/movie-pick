@@ -10,6 +10,7 @@ export type ShowStatus = "개봉예정" | "상영중" | "재개봉" | "상영종
 
 export type LoadStatusUnion = "loading" | "success" | "error";
 export type ViewModeUnion = "list" | "detail";
+export type ReviewInput = [string];
 
 // 객체 타입 (3개)  Movie/영화 정보  CastMember/출연진 정보   Review/관람객 리뷰 정보
 

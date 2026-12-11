@@ -1,10 +1,12 @@
+import type { ViewModeUnion } from "../types";
+
 type Props = {
-    setSelectedId: (value: boolean) => void;
-    selectedId: boolean;
+    setViewMode: (value: ViewModeUnion) => void;
+    viewMode: ViewModeUnion;
     favorites: Record<number, boolean>;
 };
 
-export default function HeaderNav({ setSelectedId, selectedId, favorites }: Props) {
+export default function HeaderNav({ setViewMode, viewMode, favorites }: Props) {
     return (
         <header className="border-0 border-slate-800 bg-slate-950 text-white items-center flex px-10 py-2 ">
             <div>
@@ -12,10 +14,10 @@ export default function HeaderNav({ setSelectedId, selectedId, favorites }: Prop
             </div>
             <nav className="flex gap-4 ml-auto text-[14px]">
                 <button
-                    className={`border-black rounded-2xl bg-amber-500 text-black font-bold w-10 h-5 text-center leading-5 cursor-pointer disabled:opacity-50 ${!selectedId ? "" : "pointer-events-none"}`}
-                    disabled={selectedId ? true : false}
+                    className={`border-black rounded-2xl bg-amber-500 text-black font-bold w-10 h-5 text-center leading-5 cursor-pointer disabled:opacity-50 ${viewMode === "list" ? "pointer-events-none" : ""}`}
+                    disabled={viewMode === "list" ? true : false}
                     onClick={() => {
-                        setSelectedId(true);
+                        setViewMode("list");
                     }}>
                     목록
                 </button>
